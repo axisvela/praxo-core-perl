@@ -82,7 +82,6 @@ Runnable examples live under [`language/perl/examples`](language/perl/examples).
 | [live-model](language/perl/examples/live-model) | This example connects the Perl Core to an OpenAI-compatible endpoint through `Praxo::Adapters::OpenAICompatible` and registers one low-risk `get_time` tool with a small JSON Schema. The policy allows only `model.generate` and the `get_time` `tool.invoke`; the tool scope is `["get_time"]`. |
 | [mcp](language/perl/examples/mcp) | This example uses a caller-owned in-process transport with the Perl MCP client. |
 | [provider-fallback](language/perl/examples/provider-fallback) | This example calls a fallback only after the primary fails and preserves the primary failure when both fail. |
-| [remote-workspace](language/perl/examples/remote-workspace) |  |
 | [representative-chain](language/perl/examples/representative-chain) | This deterministic example exercises the same application seams as the Go representative chain without a live provider: |
 | [retry](language/perl/examples/retry) | This example retries a transient failure with a bounded attempt count and keeps the exhausted failure state. |
 | [service](language/perl/examples/service) | This example defines a transport-neutral request handler with health, principal, and run cases. |
