@@ -11,8 +11,8 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Install | `cpanm Praxo::Core` |
 | Current version | `0.23.1` |
 | Registry publication | published |
-| Publication status | published 0.22.0 on CPAN; source tag perl/v0.23.1; portable configuration |
-| Canonical source tag | `perl/v0.23.1` (staged, not created) |
+| Publication status | published 0.23.1 on CPAN; source tag perl/v0.23.1; portable configuration |
+| Canonical source tag | [`perl/v0.23.1`](https://github.com/axisvela/praxo-core/tree/perl/v0.23.1) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.5.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/perl/ |
